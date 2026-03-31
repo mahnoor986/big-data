@@ -1,0 +1,29 @@
+
+@font-face {
+    font-family: roboto;
+    src: url(./fonts/Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+
+nav a{
+    font-family: roboto;
+    font-size: 16px;
+    font-weight: 400;
+}
+nav button{
+     font-family: roboto;
+    font-size: 16px;
+    font-weight: 400;
+}
+.head{
+     font-family: roboto;
+    font-size: 100px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+.para{
+     font-family: roboto;
+    font-size: 22px;
+    font-weight: 400;
+}
+
